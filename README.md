@@ -18,7 +18,7 @@ deno task precommit
 
 ## Architecture
 
-turtle-agent 🐢 converts natural language into RDF knowledge graphs using a
+Turtle agent converts natural language into RDF knowledge graphs using a
 multi-stage pipeline.
 
 ### Components
@@ -123,8 +123,8 @@ so you can see how entities relate inside the generated knowledge graph.
 +---------------------------------+  +---------------------------------+
 ```
 
-The system learns from previous interactions-when "Ethan" is mentioned again, it
-finds the existing entity and prompts for confirmation.
+The system learns from previous interactions. When "Ethan" is mentioned again,
+it references the existing entity and prompts for confirmation.
 
 ---
 
